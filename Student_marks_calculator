@@ -1,0 +1,59 @@
+# Student Marks Calculator
+
+# Step 1: Take student's name as input
+name = input("Enter Student Name: ")
+
+# Step 2: Take marks of 3 subjects
+m1 = int(input("Enter marks of Subject 1: "))
+m2 = int(input("Enter marks of Subject 2: "))
+m3 = int(input("Enter marks of Subject 3: "))
+
+# Step 3: Display student's name and marks
+print("\n------ Student Details ------")
+print("Student Name :", name)
+print("Subject 1 Marks :", m1)
+print("Subject 2 Marks :", m2)
+print("Subject 3 Marks :", m3)
+
+# Step 4: Calculate Total, Average, Highest and Lowest Marks
+total = m1 + m2 + m3
+average = total / 3
+highest = max(m1, m2, m3)
+lowest = min(m1, m2, m3)
+
+print("\n------ Result ------")
+print("Total Marks :", total)
+print("Average Marks :", average)
+print("Highest Marks :", highest)
+print("Lowest Marks :", lowest)
+
+# Step 5: Comparison Operations
+print("\n------ Comparisons ------")
+print("Subject 1 > Subject 2 :", m1 > m2)
+print("Subject 1 < Subject 2 :", m1 < m2)
+print("Subject 1 == Subject 2 :", m1 == m2)
+print("Subject 1 != Subject 2 :", m1 != m2)
+print("Total >= 150 :", total >= 150)
+print("Average >= 50 :", average >= 50)
+
+# Step 6: Pass or Fail
+print("\n------ Pass/Fail ------")
+if m1 >= 33 and m2 >= 33 and m3 >= 33:
+    print("Result : PASS")
+else:
+    print("Result : FAIL")
+
+# Step 7: Grade Calculation
+print("\n------ Grade ------")
+if average >= 90:
+    print("Grade : A+")
+elif average >= 80:
+    print("Grade : A")
+elif average >= 70:
+    print("Grade : B")
+elif average >= 60:
+    print("Grade : C")
+elif average >= 33:
+    print("Grade : D")
+else:
+    print("Grade : F")
